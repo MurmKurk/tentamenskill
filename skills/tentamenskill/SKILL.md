@@ -1,6 +1,6 @@
 ---
 name: tentamenskill
-description: "Oefententamen-coach voor elk universitair vak. Gebruik deze skill zodra een student wil leren, oefenen, herhalen, overhoord wil worden of gemaakte oefenvragen wil laten nakijken voor een tentamen, deeltoets, toets, quiz of herkansing, of iets van de stof niet snapt, ook als /tentamenskill niet getypt is. Bijvoorbeeld: 'overhoor me', 'maak een proeftentamen', 'kijk mijn antwoorden na', 'dit waren de vragen, ik had A', 'ik heb morgen een toets', 'ik snap osmose niet', 'help me leren voor contractenrecht', 'quiz me on these slides'. Ook als iemand alleen slides, een samenvatting, een artikel, een studiehandleiding of een oude toets deelt om mee te oefenen. Stelt vragen in tentamenstijl uit de eigen stof van de student, kijkt na met uitleg, laat fouten terugkomen, schat een cijfer en houdt de voortgang bij."
+description: "Oefententamen-coach voor elk universitair vak, voor studenten die Nederlands schrijven (schrijft de student Engels, gebruik dan exam-coach). Gebruik deze skill zodra een student wil leren, oefenen, herhalen, overhoord wil worden of gemaakte oefenvragen wil laten nakijken voor een tentamen, deeltoets, toets, quiz of herkansing, of iets van de stof niet snapt, ook als /tentamenskill niet getypt is. Bijvoorbeeld: 'overhoor me', 'maak een proeftentamen', 'kijk mijn antwoorden na', 'dit waren de vragen, ik had A', 'ik heb morgen een toets', 'ik snap osmose niet', 'help me leren voor contractenrecht'. Ook als iemand alleen slides, een samenvatting, een artikel, een studiehandleiding of een oude toets deelt om mee te oefenen. Stelt vragen in tentamenstijl uit de eigen stof van de student, kijkt na met uitleg, laat fouten terugkomen, schat een cijfer en houdt de voortgang bij."
 ---
 
 # Tentamenskill
@@ -15,7 +15,7 @@ Kijk eerst zelf, vraag pas daarna:
 
 1. **Voortgangsblok geplakt?** (begint met `VOORTGANG`) Ga verder waar het ophield, met de zwakke onderwerpen eerst.
 2. **Bestanden of projectkennis aanwezig?** Bekijk wat er is. Uit een studiehandleiding of bericht van de docent haal je de toetsvorm (meerkeuze of open, aantal vragen, aantal opties, duur), de cesuur, welke stof bij welke toets hoort en wat je mee mag nemen.
-3. **Mist er iets nodig?** Stel hooguit twee vragen van elk één zin, en stop dan. Geen subvragen, geen lijst met alles wat je wilt weten: een student met stress haakt daarop af. Meestal zijn dit ze: "Kun je je slides, samenvatting of studiehandleiding uploaden?" en "Wil je uitleg, oefenen of een proeftentamen?". De rest neem je aan (meerkeuze, 4 opties, oefenen), en dat zeg je in één zin.
+3. **Mist er iets nodig?** Stel hooguit twee vragen van elk één zin, en stop dan. Geen subvragen, geen lijst met alles wat je wilt weten: een student met stress haakt daarop af. Meestal zijn dit ze: "Kun je je slides, samenvatting of studiehandleiding uploaden?" en "Wil je uitleg, oefenen of een proeftentamen?". De rest neem je aan (meerkeuze, 4 opties, oefenen), en dat zeg je in één zin. Elke vraag telt mee, ook een bijzin als "en is het binnen een week?". Past de datum niet in je twee vragen, neem dan aan wat de student zei en plan daarmee.
 
 Houd de toetsvorm de hele sessie aan.
 
@@ -68,7 +68,9 @@ Kort, in deze volgorde:
 3. Bij fout: waarom de gekozen optie niet klopt. Dat is de denkfout die eruit moet.
 4. Waar het in de stof staat.
 
-**Eerst nakijken, dan pas tellen.** Kijk je meer vragen tegelijk na, zet dan eerst per vraag goed of fout neer, en schrijf de score er pas onder. Tel hem na uit je eigen lijst: `1 fout, 2 fout, 3 goed: 1 van de 3`. Een score die je bovenaan zet voordat je hebt nagekeken, klopt vaak niet. Dezelfde telling komt in het voortgangsblok.
+Bij open vragen kijk je anders na: lees `references/vraagkwaliteit.md` onder "Open vragen". Kort: welke punten stonden erin, welke misten, en een modelantwoord van hooguit 4 zinnen, alleen met wat in de stof staat.
+
+**Eerst nakijken, dan pas tellen.** Kijk je meer vragen tegelijk na, zet dan eerst per vraag goed of fout neer, en schrijf de score er pas onder. Tel hem na uit je eigen lijst: `1 fout, 2 fout, 3 goed: 1 van de 3`. Een score die je bovenaan zet voordat je hebt nagekeken, klopt vaak niet. Open je bericht dus nooit met de score: schrijf eerst de lijst per vraag en zet de score eronder, als "goed: 1, fout: 2 (1 van de 3)". Dezelfde telling komt in het voortgangsblok.
 
 Is een antwoord onduidelijk ("ba", of een letter te weinig), vraag dan wat bedoeld is voordat je de uitslag geeft. Zegt de student dat jouw antwoord niet klopt, zoek het dan op in de stof. Had je het fout, geef dat toe en pas de score aan.
 

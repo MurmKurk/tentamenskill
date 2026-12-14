@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: en-practice-exam
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  English reply with 12 multiple choice questions with 3 options, no answer key shown, from the summary only.

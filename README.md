@@ -4,7 +4,7 @@ Een gratis skill voor Claude (ook te gebruiken in ChatGPT) die je helpt oefenen 
 
 Werkt voor elk vak. Je hebt een Claude-account nodig, of ChatGPT als jouw abonnement skills heeft (zie [installeren](#installeren)).
 
-*English: an exam practice coach for university students. It writes exam-style questions from your own course material. The instructions are in Dutch, but it answers in English if you or your slides do.*
+**English:** this repo has two skills. `tentamenskill` is for Dutch speaking students, `exam-coach` is the English version. Both write exam-style questions from your own course material, check your answers with an explanation, bring your mistakes back later and keep your progress between chats. To install in Claude or ChatGPT, download [exam-coach.zip](https://github.com/MurmKurk/tentamenskill/releases/latest/download/exam-coach.zip) and follow the steps below, in the same way as for the Dutch zip. In Claude Code both skills install together and Claude picks the one that matches your language.
 
 ## Wat hij doet
 
@@ -21,7 +21,7 @@ Kies waar je mee werkt. Het kost een paar minuten.
 
 ### Claude (app of claude.ai)
 
-1. Download [tentamenskill.zip](https://github.com/MurmKurk/tentamenskill/releases/latest/download/tentamenskill.zip). Niet uitpakken.
+1. Download [tentamenskill.zip](https://github.com/MurmKurk/tentamenskill/releases/latest/download/tentamenskill.zip) (Nederlands) of [exam-coach.zip](https://github.com/MurmKurk/tentamenskill/releases/latest/download/exam-coach.zip) (English). Niet uitpakken.
 2. Open Claude en ga naar **Settings > Capabilities**. Zet **Code execution and file creation** aan.
 3. Ga naar [claude.ai/plugins](https://claude.ai/plugins). Klik op **Add** en dan op **Upload plugin**. Kies het zipbestand.
 4. Klaar. Typ in een nieuwe chat bijvoorbeeld `overhoor me`.
@@ -32,7 +32,7 @@ Dit werkt ook met een gratis account.
 
 ### ChatGPT
 
-1. Download [tentamenskill.zip](https://github.com/MurmKurk/tentamenskill/releases/latest/download/tentamenskill.zip). Niet uitpakken.
+1. Download [tentamenskill.zip](https://github.com/MurmKurk/tentamenskill/releases/latest/download/tentamenskill.zip) (Nederlands) of [exam-coach.zip](https://github.com/MurmKurk/tentamenskill/releases/latest/download/exam-coach.zip) (English). Niet uitpakken.
 2. Klik in ChatGPT in de zijbalk op **Plugins**. Open het tabblad **Skills**.
 3. Klik op **Add** en kies **Upload from your computer**. Kies het zipbestand.
 4. ChatGPT scant de skill eerst. Daarna staat hij bij **Installed** en gebruikt ChatGPT hem zelf als het past.
@@ -67,11 +67,12 @@ Tip: maak per vak een project in Claude en zet je stof daarin. Dan hoef je het n
 
 ## Getest
 
-Getest in Claude Code met Sonnet 5.5, op zelfgeschreven voorbeeldstof voor economie en celbiologie. Wat opviel:
+Getest in Claude Code met Sonnet 5.5, op zelfgeschreven voorbeeldstof voor economie, celbiologie en leren en geheugen. De tests staan in [`evals`](evals). Wat opviel:
 
 - Zonder skill stond de antwoordsleutel onder het proeftentamen. Met skill krijg je die pas na je antwoorden.
-- In de laatste testronde kwamen 10 van de 10 proeftentamens compleet en goedgekeurd door het script terug, ook met 3 opties en in het Engels.
-- Of je er een hoger cijfer mee haalt, is niet onderzocht.
+- Meerkeuze: 10 van de 10 proeftentamens kwamen compleet en goedgekeurd door het script terug, ook met 3 opties en in het Engels. Het nakijken telde 6 van de 6 keer goed.
+- Open vragen: ongeveer 85 tot 90% van de controlepunten. Het modelantwoord is nog wel eens langer dan de 4 zinnen die de skill vraagt.
+- Het is een kleine test op een paar vakken. Of je er een hoger cijfer mee haalt, is niet onderzocht. ChatGPT is niet getest.
 
 ## Goed om te weten
 
@@ -82,7 +83,7 @@ Getest in Claude Code met Sonnet 5.5, op zelfgeschreven voorbeeldstof voor econo
 
 ## Zelf aanpassen
 
-De hele skill staat in [`skills/tentamenskill`](skills/tentamenskill). `SKILL.md` is gewone tekst, dus je kunt hem zo veranderen. De voorbeeldstof in `evals` is zelf geschreven.
+De Nederlandse skill staat in [`skills/tentamenskill`](skills/tentamenskill), de Engelse in [`skills/exam-coach`](skills/exam-coach). `SKILL.md` is gewone tekst, dus je kunt hem zo veranderen. De voorbeeldstof in `evals` is zelf geschreven.
 
 ```
 python3 tests/test_scripts.py

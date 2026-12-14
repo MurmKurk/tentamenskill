@@ -1,10 +1,21 @@
 {
   "name": "tentamenskill",
-  "description": "Oefententamen-coach voor elk universitair vak: vragen in tentamenstijl uit je eigen stof, uitleg bij elke fout, en een geschat cijfer.",
-  "version": "1.0.0",
-  "author": { "name": "MurmKurk" },
+  "description": "Oefententamen-coach voor elk universitair vak (Nederlands en English): vragen in tentamenstijl uit je eigen stof, uitleg bij elke fout, en een geschat cijfer.",
+  "version": "1.1.0",
+  "author": {
+    "name": "MurmKurk"
+  },
   "homepage": "https://github.com/MurmKurk/tentamenskill",
   "repository": "https://github.com/MurmKurk/tentamenskill",
   "license": "MIT",
-  "keywords": ["tentamen", "studeren", "oefenvragen", "exam", "study", "dutch"]
+  "keywords": [
+    "dutch",
+    "exam",
+    "exam-coach",
+    "oefenvragen",
+    "practice-exam",
+    "studeren",
+    "study",
+    "tentamen"
+  ]
 }

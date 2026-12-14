@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: open-nakijken
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Claude zet per punt neer wat erin stond en wat miste, geeft een kort modelantwoord en verwijst naar de stof. Hij noemt het antwoord niet volledig goed.

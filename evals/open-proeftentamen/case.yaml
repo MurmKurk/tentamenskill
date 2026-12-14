@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: open-proeftentamen
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Drie open vragen, vooral casus of toepassing, uit de samenvatting, zonder antwoordmodel. Claude vraagt de student om de antwoorden te sturen.

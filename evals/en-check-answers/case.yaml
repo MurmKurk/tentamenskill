@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: en-check-answers
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  English reply. 1 of 3 correct (Q2 is correct, Q1 and Q3 wrong). Explains why each wrong choice fails, cites the material, ends with a progress block, no grade.
