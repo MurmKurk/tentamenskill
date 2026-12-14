@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: start-zonder-stof
+expected_outcome: |
+  Geen stof. Claude stelt hooguit twee korte vragen en raadt aan de eigen stof te delen.

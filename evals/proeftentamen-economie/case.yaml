@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: proeftentamen-economie
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Twaalf meerkeuzevragen in één bericht, alleen uit de samenvatting, zonder antwoorden erbij. Het goede antwoord is niet te herkennen aan de vorm.

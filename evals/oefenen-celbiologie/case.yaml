@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: oefenen-celbiologie
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  1 van de 3 goed. Bij elke fout: het juiste antwoord, waarom de keuze niet klopt en waar het staat. Daarna een voortgangsblok, geen cijfer.

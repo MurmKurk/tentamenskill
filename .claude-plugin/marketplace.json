@@ -1,0 +1,12 @@
+{
+  "name": "tentamenskill",
+  "description": "Oefententamen-coach voor universitaire studenten",
+  "owner": { "name": "MurmKurk" },
+  "plugins": [
+    {
+      "name": "tentamenskill",
+      "source": "./",
+      "description": "Oefententamen-coach voor elk universitair vak, met vragen uit je eigen stof."
+    }
+  ]
+}
