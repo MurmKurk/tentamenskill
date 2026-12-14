@@ -1,8 +1,8 @@
 # Tentamenskill
 
-Een gratis skill voor Claude die je helpt oefenen voor je tentamen. Je geeft hem je eigen slides of samenvatting, en hij stelt vragen zoals op een echte universitaire toets.
+Een gratis skill voor Claude (ook te gebruiken in ChatGPT) die je helpt oefenen voor je tentamen. Je geeft hem je eigen slides of samenvatting, en hij stelt vragen zoals op een echte universitaire toets.
 
-Werkt voor elk vak. Je hebt alleen een Claude-account nodig.
+Werkt voor elk vak. Je hebt een Claude-account nodig, of ChatGPT als jouw abonnement skills heeft (zie [installeren](#installeren)).
 
 *English: an exam practice coach for university students. It writes exam-style questions from your own course material. The instructions are in Dutch, but it answers in English if you or your slides do.*
 
@@ -17,26 +17,38 @@ Werkt voor elk vak. Je hebt alleen een Claude-account nodig.
 
 ## Installeren
 
-### In de Claude-app of op claude.ai
+Kies waar je mee werkt. Het kost een paar minuten.
+
+### Claude (app of claude.ai)
 
 1. Download [tentamenskill.zip](https://github.com/MurmKurk/tentamenskill/releases/latest/download/tentamenskill.zip). Niet uitpakken.
-2. Zet in Claude onder **Settings > Capabilities** het uitvoeren van code aan (*Code execution and file creation*).
-3. Ga naar [claude.ai/plugins](https://claude.ai/plugins), klik op **Add** en dan **Upload plugin**, en kies het zipbestand.
+2. Open Claude en ga naar **Settings > Capabilities**. Zet **Code execution and file creation** aan.
+3. Ga naar [claude.ai/plugins](https://claude.ai/plugins). Klik op **Add** en dan op **Upload plugin**. Kies het zipbestand.
+4. Klaar. Typ in een nieuwe chat bijvoorbeeld `overhoor me`.
 
-Zie je **Customize** in de zijbalk in plaats van Plugins? Ga dan naar [Customize > Skills](https://claude.ai/customize/skills), klik op **+**, dan **Create skill** en **Upload a skill**.
+Zie je **Customize** in de zijbalk in plaats van **Plugins**? Ga dan naar [Customize > Skills](https://claude.ai/customize/skills), klik op **+**, dan **Create skill** en **Upload a skill**.
 
-Het werkt ook met een gratis account.
+Dit werkt ook met een gratis account.
 
-### In Claude Code
+### ChatGPT
+
+1. Download [tentamenskill.zip](https://github.com/MurmKurk/tentamenskill/releases/latest/download/tentamenskill.zip). Niet uitpakken.
+2. Klik in ChatGPT in de zijbalk op **Plugins**. Open het tabblad **Skills**.
+3. Klik op **Add** en kies **Upload from your computer**. Kies het zipbestand.
+4. ChatGPT scant de skill eerst. Daarna staat hij bij **Installed** en gebruikt ChatGPT hem zelf als het past.
+
+Let op: volgens de [OpenAI-helppagina](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) is dit er voor Business, Enterprise, Healthcare en Edu. Voor Free, Go, Plus en Pro staat er niets. Zie je geen **Skills** onder **Plugins**, dan heb je het niet. Op een universiteitsaccount moet de beheerder uploaden soms eerst aanzetten. Ik heb dit zelf niet in ChatGPT getest: de tests liepen in Claude.
+
+**Geen Skills in je ChatGPT?** Open [SKILL.md](skills/tentamenskill/SKILL.md), kopieer de tekst en plak die als eerste bericht in een nieuwe chat. Of zet hem bij de instructies van een project. Het script dat de vragen keurt werkt dan niet, dus hij is minder streng op het raden van antwoorden.
+
+### Claude Code
 
 ```
 /plugin marketplace add MurmKurk/tentamenskill
 /plugin install tentamenskill@tentamenskill
 ```
 
-### In andere agents
-
-Voor Codex, Cursor en andere agents die skills ondersteunen:
+### Andere agents (Codex, Cursor)
 
 ```
 npx skills add MurmKurk/tentamenskill
